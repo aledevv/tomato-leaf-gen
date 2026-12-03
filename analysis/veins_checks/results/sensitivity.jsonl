@@ -1,0 +1,493 @@
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.47, "w1_mean": 0.08319817299802378}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.513, "w1_mean": 0.07881332608790513}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5242825607064018, "w1_mean": 0.09378154061499533}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.49448123620309054, "w1_mean": 0.09514958827010715}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.499, "w1_mean": 0.08070309422935777}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.508, "w1_mean": 0.1444936316445647}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.533, "w1_mean": 0.14889039125788583}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5154525386313465, "w1_mean": 0.12959547454214856}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5629139072847682, "w1_mean": 0.16713037605181716}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.528, "w1_mean": 0.32945982231570625}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.571, "w1_mean": 0.3238020111196464}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.634, "w1_mean": 0.3991539109000249}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5905077262693157, "w1_mean": 0.2083643497275962}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7726269315673289, "w1_mean": 0.3248646993333448}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.641, "w1_mean": 0.8827731436365771}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.791, "w1_mean": 0.7129263686816237}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.839, "w1_mean": 0.9381958652053233}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.8068432671081678, "w1_mean": 0.34057732144646036}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9608076009501187, "w1_mean": 0.6096357485871318}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.819, "w1_mean": 1.8115054421648447}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.974, "w1_mean": 1.2861343203135371}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.961, "w1_mean": 1.6997257897873874}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9602649006622517, "w1_mean": 0.4649100509499103}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9980842911877394, "w1_mean": 0.8946786767237217}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.977, "w1_mean": 2.684882843435049}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.495, "w1_mean": 0.08499821266157884}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.504, "w1_mean": 0.08971819407957028}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5526315789473685, "w1_mean": 0.20098234267635728}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5729665071770335, "w1_mean": 0.1936621511418731}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.496, "w1_mean": 0.05909422741509223}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.493, "w1_mean": 0.0927723028073353}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.531, "w1_mean": 0.12539835831400684}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.662534435261708, "w1_mean": 0.4003229686515563}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7148760330578512, "w1_mean": 0.3671575697265335}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.499, "w1_mean": 0.12847854313358492}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.517, "w1_mean": 0.12097677403465237}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.594, "w1_mean": 0.20177656579358028}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.806390977443609, "w1_mean": 0.7153977816867129}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.8867924528301887, "w1_mean": 0.664514967718016}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.524, "w1_mean": 0.29163183154849004}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.633, "w1_mean": 0.17371642221818256}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.736, "w1_mean": 0.35325369204118867}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9401408450704225, "w1_mean": 1.2356942521753937}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9782608695652174, "w1_mean": 1.1640927080134331}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.581, "w1_mean": 0.6190912369588927}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.986, "w1_mean": 0.8371275290206661}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.999, "w1_mean": 1.058621574937859}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5452538631346578, "w1_mean": 0.1340481483056311}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5816777041942605, "w1_mean": 0.17260550481795062}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.495, "w1_mean": 0.12351827727930878}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.998, "w1_mean": 1.6793474111522766}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 1.0, "w1_mean": 1.7752403888897137}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5883002207505519, "w1_mean": 0.16864225419764636}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7472406181015453, "w1_mean": 0.24777433115465372}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.517, "w1_mean": 0.16666737008516735}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 1.0, "w1_mean": 2.454241881981943}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 1.0, "w1_mean": 2.2931903135358223}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.6754966887417219, "w1_mean": 0.20249758710286997}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.8565121412803532, "w1_mean": 0.3088576294572668}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.524, "w1_mean": 0.1516214689458428}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 1.0, "w1_mean": 3.061238543323036}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 1.0, "w1_mean": 2.7132462268769135}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7284768211920529, "w1_mean": 0.24060669747344154}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.9161147902869757, "w1_mean": 0.3641279104362297}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.501, "w1_mean": 0.08377514183973525}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.49, "w1_mean": 0.09361702153623772}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.509, "w1_mean": 0.07508207354532527}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.522075055187638, "w1_mean": 0.1399414786368324}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5342163355408388, "w1_mean": 0.16665257439607473}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.508, "w1_mean": 0.06056867907691817}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.533, "w1_mean": 0.17416985565336215}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.547, "w1_mean": 0.11303874736208158}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.5717439293598234, "w1_mean": 0.19984368295015015}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.616822429906542, "w1_mean": 0.24929825114182733}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.544, "w1_mean": 0.06504967724038738}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.728, "w1_mean": 0.39877905675865577}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.658, "w1_mean": 0.25842114853383863}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.6556291390728477, "w1_mean": 0.24064142535197597}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7023498694516971, "w1_mean": 0.3171961644816926}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.521, "w1_mean": 0.07997157816517904}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.826, "w1_mean": 0.5713707875225668}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.723, "w1_mean": 0.3697377530438368}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7527593818984547, "w1_mean": 0.30511932903599404}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.7829131652661064, "w1_mean": 0.3859828911151462}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.506, "w1_mean": 0.1015003249902743}
+{"subset": "field", "kind": "none", "strength": 0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.492, "w1_mean": 0.07132386697563864}
+{"subset": "field", "kind": "none", "strength": 0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.504, "w1_mean": 0.0679773006509342}
+{"subset": "field", "kind": "none", "strength": 0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5102880658436214, "w1_mean": 0.09253235664493112}
+{"subset": "field", "kind": "none", "strength": 0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5061728395061729, "w1_mean": 0.08951043727779295}
+{"subset": "field", "kind": "none", "strength": 0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.469, "w1_mean": 0.08359706314864716}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.488, "w1_mean": 0.17464306484538106}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.52, "w1_mean": 0.20767954107392342}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5133744855967078, "w1_mean": 0.14378042634745608}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5637860082304527, "w1_mean": 0.18907027067271825}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.523, "w1_mean": 0.4389416036468282}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.608, "w1_mean": 0.38292170173993034}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.656, "w1_mean": 0.49884499115902464}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6265432098765432, "w1_mean": 0.23204667881597194}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.7746913580246914, "w1_mean": 0.3584606710486841}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.635, "w1_mean": 1.0556095492947382}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.86, "w1_mean": 0.8388092345573257}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.861, "w1_mean": 1.1155924554575418}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.8703703703703703, "w1_mean": 0.3791858841793584}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.975583864118896, "w1_mean": 0.6678894892197853}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.883, "w1_mean": 2.0839607722082523}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.982, "w1_mean": 1.5303107896684696}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.987, "w1_mean": 2.03772474223257}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9794238683127572, "w1_mean": 0.5186621520920206}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9968454258675079, "w1_mean": 0.9959705608401334}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.985, "w1_mean": 3.0587559691863224}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5, "w1_mean": 0.08999116740835106}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.51, "w1_mean": 0.07957713800382502}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5665938864628821, "w1_mean": 0.2886707899150186}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6069868995633187, "w1_mean": 0.255886544418283}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.506, "w1_mean": 0.13429195285791068}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.505, "w1_mean": 0.11438537721869695}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.524, "w1_mean": 0.1281406446555418}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6849148418491484, "w1_mean": 0.5230054224009233}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.7287104622871047, "w1_mean": 0.45971175037750894}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.512, "w1_mean": 0.2263361487967058}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.549, "w1_mean": 0.157019585509486}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.591, "w1_mean": 0.21524339234826687}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.8104477611940298, "w1_mean": 0.8751799455708161}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.8925373134328358, "w1_mean": 0.7920988277198794}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.517, "w1_mean": 0.40899145737371856}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.689, "w1_mean": 0.23786372694776103}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.77, "w1_mean": 0.3985708756651542}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9453551912568307, "w1_mean": 1.4881852011328605}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9726775956284153, "w1_mean": 1.3800340136664162}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.576, "w1_mean": 0.7761856205431659}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.99, "w1_mean": 0.8192055705410775}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.997, "w1_mean": 1.0293488937627513}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5421810699588477, "w1_mean": 0.13944724354453614}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6810699588477366, "w1_mean": 0.18918402726808908}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.533, "w1_mean": 0.1328032931030777}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.998, "w1_mean": 1.498814288838336}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 1.0, "w1_mean": 1.7214934961669905}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5836776859504132, "w1_mean": 0.17713210503106327}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.8171487603305785, "w1_mean": 0.2747416413429393}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.48, "w1_mean": 0.10924161657886013}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 1.0, "w1_mean": 2.011488914205299}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 1.0, "w1_mean": 2.2103677644692077}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6309278350515464, "w1_mean": 0.21709942343391025}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9237113402061856, "w1_mean": 0.34547778705628146}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.522, "w1_mean": 0.10533854315762665}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 1.0, "w1_mean": 2.439509531971706}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 1.0, "w1_mean": 2.640731757885695}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6753112033195021, "w1_mean": 0.2727358605650223}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.9553941908713693, "w1_mean": 0.43667110385696933}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.524, "w1_mean": 0.2621202274287182}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.507, "w1_mean": 0.13005246826683856}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.535, "w1_mean": 0.1136623741423259}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5195473251028807, "w1_mean": 0.12870747009199934}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.6049382716049383, "w1_mean": 0.1819249096254288}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.514, "w1_mean": 0.11414427871964132}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.582, "w1_mean": 0.2406617973743201}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.574, "w1_mean": 0.1850916197027321}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.5833333333333334, "w1_mean": 0.1898700347646722}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.66, "w1_mean": 0.27537400346635277}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.529, "w1_mean": 0.15949772594175934}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.756, "w1_mean": 0.4502625269740187}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.656, "w1_mean": 0.3416840365124034}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.677319587628866, "w1_mean": 0.2520447606602346}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.76625, "w1_mean": 0.3669587787568128}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.487, "w1_mean": 0.19566825464544865}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.863, "w1_mean": 0.5593202773841761}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.718, "w1_mean": 0.41757007687043707}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.7531914893617021, "w1_mean": 0.3770323827340672}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.8160919540229885, "w1_mean": 0.48293349818208636}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.496, "w1_mean": 0.24536561875204815}
+{"subset": "BILs", "kind": "none", "strength": 0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.507, "w1_mean": 0.07337527231041435}
+{"subset": "BILs", "kind": "none", "strength": 0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.522, "w1_mean": 0.08546633741712727}
+{"subset": "BILs", "kind": "none", "strength": 0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5158227848101266, "w1_mean": 0.09180317461406982}
+{"subset": "BILs", "kind": "none", "strength": 0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.4873417721518987, "w1_mean": 0.09263445038649497}
+{"subset": "BILs", "kind": "none", "strength": 0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.504, "w1_mean": 0.057866933496973326}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.531, "w1_mean": 0.11874037381188511}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.505, "w1_mean": 0.12919503577107824}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5147679324894515, "w1_mean": 0.1239415903297538}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.1, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5316455696202531, "w1_mean": 0.1556282205078779}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.518, "w1_mean": 0.2837224304437619}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.574, "w1_mean": 0.27985443051971337}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.577, "w1_mean": 0.32032442646367704}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5664556962025317, "w1_mean": 0.19167993660688268}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.25, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7310126582278481, "w1_mean": 0.29521141117920574}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.563, "w1_mean": 0.7523249639847934}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.75, "w1_mean": 0.6133519805186207}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.766, "w1_mean": 0.748900107443258}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7668776371308017, "w1_mean": 0.3044858873450367}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.9536199095022625, "w1_mean": 0.544483898446644}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.773, "w1_mean": 1.5329901741344083}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.934, "w1_mean": 1.0920860200002576}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.938, "w1_mean": 1.3766326020001733}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.9430379746835443, "w1_mean": 0.4118805676359137}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.75, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.993006993006993, "w1_mean": 0.809677198360374}
+{"subset": "BILs", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.954, "w1_mean": 2.2762070887530053}
+{"subset": "BILs", "kind": "cut", "strength": 0.5, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.499, "w1_mean": 0.08107660073139669}
+{"subset": "BILs", "kind": "cut", "strength": 0.5, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.532, "w1_mean": 0.11511819016332225}
+{"subset": "BILs", "kind": "cut", "strength": 0.5, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5625, "w1_mean": 0.2616102306066684}
+{"subset": "BILs", "kind": "cut", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5659090909090909, "w1_mean": 0.23415461512821462}
+{"subset": "BILs", "kind": "cut", "strength": 0.5, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.491, "w1_mean": 0.0697407078204248}
+{"subset": "BILs", "kind": "cut", "strength": 1.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.51, "w1_mean": 0.09878477671870604}
+{"subset": "BILs", "kind": "cut", "strength": 1.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.551, "w1_mean": 0.14845843140654255}
+{"subset": "BILs", "kind": "cut", "strength": 1.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.687041564792176, "w1_mean": 0.44383474421668556}
+{"subset": "BILs", "kind": "cut", "strength": 1.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7029339853300733, "w1_mean": 0.3910245141910077}
+{"subset": "BILs", "kind": "cut", "strength": 1.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.487, "w1_mean": 0.12634984782573616}
+{"subset": "BILs", "kind": "cut", "strength": 2.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.558, "w1_mean": 0.1252804625707182}
+{"subset": "BILs", "kind": "cut", "strength": 2.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.577, "w1_mean": 0.21940203616930118}
+{"subset": "BILs", "kind": "cut", "strength": 2.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7453416149068323, "w1_mean": 0.758315697663538}
+{"subset": "BILs", "kind": "cut", "strength": 2.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.867601246105919, "w1_mean": 0.6774417355332367}
+{"subset": "BILs", "kind": "cut", "strength": 2.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.508, "w1_mean": 0.2656808106032727}
+{"subset": "BILs", "kind": "cut", "strength": 4.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.656, "w1_mean": 0.18279529704163663}
+{"subset": "BILs", "kind": "cut", "strength": 4.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.711, "w1_mean": 0.3382335860819628}
+{"subset": "BILs", "kind": "cut", "strength": 4.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.9243243243243243, "w1_mean": 1.265449609769426}
+{"subset": "BILs", "kind": "cut", "strength": 4.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.9809782608695652, "w1_mean": 1.1558613516481997}
+{"subset": "BILs", "kind": "cut", "strength": 4.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.535, "w1_mean": 0.5416876424174837}
+{"subset": "BILs", "kind": "thicken", "strength": 2, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.975, "w1_mean": 0.6462101134612246}
+{"subset": "BILs", "kind": "thicken", "strength": 2, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.993, "w1_mean": 0.9277094512433831}
+{"subset": "BILs", "kind": "thicken", "strength": 2, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5031645569620253, "w1_mean": 0.10863012026436387}
+{"subset": "BILs", "kind": "thicken", "strength": 2, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5274261603375527, "w1_mean": 0.12934903471737982}
+{"subset": "BILs", "kind": "thicken", "strength": 2, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.499, "w1_mean": 0.0832975506942619}
+{"subset": "BILs", "kind": "thicken", "strength": 3, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.999, "w1_mean": 1.2538546775078243}
+{"subset": "BILs", "kind": "thicken", "strength": 3, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.999, "w1_mean": 1.570857751268302}
+{"subset": "BILs", "kind": "thicken", "strength": 3, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.583864118895966, "w1_mean": 0.15195252562118658}
+{"subset": "BILs", "kind": "thicken", "strength": 3, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.6932059447983014, "w1_mean": 0.19904277659301106}
+{"subset": "BILs", "kind": "thicken", "strength": 3, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.494, "w1_mean": 0.07573469192680767}
+{"subset": "BILs", "kind": "thicken", "strength": 4, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 1.0, "w1_mean": 1.8195376548473745}
+{"subset": "BILs", "kind": "thicken", "strength": 4, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 1.0, "w1_mean": 2.062435269912352}
+{"subset": "BILs", "kind": "thicken", "strength": 4, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.619198312236287, "w1_mean": 0.1787576235498695}
+{"subset": "BILs", "kind": "thicken", "strength": 4, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7932489451476793, "w1_mean": 0.2574641890790322}
+{"subset": "BILs", "kind": "thicken", "strength": 4, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.534, "w1_mean": 0.0528567309583924}
+{"subset": "BILs", "kind": "thicken", "strength": 5, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 1.0, "w1_mean": 2.2728909240973767}
+{"subset": "BILs", "kind": "thicken", "strength": 5, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 1.0, "w1_mean": 2.46103461702571}
+{"subset": "BILs", "kind": "thicken", "strength": 5, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7162447257383966, "w1_mean": 0.2219095472207778}
+{"subset": "BILs", "kind": "thicken", "strength": 5, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.8776371308016878, "w1_mean": 0.3168174565425937}
+{"subset": "BILs", "kind": "thicken", "strength": 5, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.512, "w1_mean": 0.10976445106547095}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.494, "w1_mean": 0.08395392833820295}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.551, "w1_mean": 0.0788546324121126}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5421940928270043, "w1_mean": 0.12867820027660998}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5622362869198312, "w1_mean": 0.16511101409099352}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.512, "w1_mean": 0.06024804157695301}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.576, "w1_mean": 0.17899450612859036}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.526, "w1_mean": 0.12034443951338933}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.5675105485232067, "w1_mean": 0.18326858050497502}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.6108545034642032, "w1_mean": 0.2466785127156995}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.476, "w1_mean": 0.08193035583017193}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.718, "w1_mean": 0.3769168755021899}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.585, "w1_mean": 0.25435759265004027}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.6371308016877637, "w1_mean": 0.22793196568374313}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7129629629629629, "w1_mean": 0.309748231326084}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.493, "w1_mean": 0.09759553509012098}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.817, "w1_mean": 0.5148574419605233}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.68, "w1_mean": 0.33962917382639346}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7473118279569892, "w1_mean": 0.28484683377018394}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany_minor", "binary": false, "n": 500, "n_photos": 342, "one_nna": 0.7819767441860465, "w1_mean": 0.3747147194555537}
+{"subset": "BILs", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": true, "n": 500, "n_photos": 342, "one_nna": 0.502, "w1_mean": 0.12526547064748275}
+{"subset": "tomato_entire", "kind": "none", "strength": 0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5133928571428571, "w1_mean": 0.11323608557774707}
+{"subset": "tomato_entire", "kind": "none", "strength": 0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.44642857142857145, "w1_mean": 0.09165270036442073}
+{"subset": "tomato_entire", "kind": "none", "strength": 0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.47115384615384615, "w1_mean": 0.11458256101254531}
+{"subset": "tomato_entire", "kind": "none", "strength": 0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.47836538461538464, "w1_mean": 0.11217541699058083}
+{"subset": "tomato_entire", "kind": "none", "strength": 0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.4799107142857143, "w1_mean": 0.05703429462070499}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.515625, "w1_mean": 0.2008875208794628}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.47544642857142855, "w1_mean": 0.19080406031810068}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.47836538461538464, "w1_mean": 0.1637526881043305}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.1, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5456730769230769, "w1_mean": 0.20355969020503392}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5401785714285714, "w1_mean": 0.39074877576880546}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.625, "w1_mean": 0.393484144059948}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.6183035714285714, "w1_mean": 0.448843860724735}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5456730769230769, "w1_mean": 0.24655989738218048}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.25, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.7091346153846154, "w1_mean": 0.36595701039905953}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.6160714285714286, "w1_mean": 0.9696990355349162}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.7879464285714286, "w1_mean": 0.7836847381200589}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.8147321428571429, "w1_mean": 0.9508166416547781}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.8052884615384616, "w1_mean": 0.378698631695021}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.9207920792079208, "w1_mean": 0.6344933675866945}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.8459821428571429, "w1_mean": 1.8935528306663436}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.953125, "w1_mean": 1.3559213784156237}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.9553571428571429, "w1_mean": 1.6755137354693757}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.9591346153846154, "w1_mean": 0.5082724344747068}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.75, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.9958677685950413, "w1_mean": 0.9438950756948546}
+{"subset": "tomato_entire", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.9910714285714286, "w1_mean": 2.799473793736984}
+{"subset": "tomato_entire", "kind": "cut", "strength": 0.5, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5022321428571429, "w1_mean": 0.11891523475595993}
+{"subset": "tomato_entire", "kind": "cut", "strength": 0.5, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5111607142857143, "w1_mean": 0.11196722213935079}
+{"subset": "tomato_entire", "kind": "cut", "strength": 0.5, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5181347150259067, "w1_mean": 0.24470474549906848}
+{"subset": "tomato_entire", "kind": "cut", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5310880829015544, "w1_mean": 0.2283688274866449}
+{"subset": "tomato_entire", "kind": "cut", "strength": 0.5, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5089285714285714, "w1_mean": 0.08729436464834199}
+{"subset": "tomato_entire", "kind": "cut", "strength": 1.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5200892857142857, "w1_mean": 0.11956532359473736}
+{"subset": "tomato_entire", "kind": "cut", "strength": 1.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5111607142857143, "w1_mean": 0.13580970466616307}
+{"subset": "tomato_entire", "kind": "cut", "strength": 1.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.615819209039548, "w1_mean": 0.44470579169168145}
+{"subset": "tomato_entire", "kind": "cut", "strength": 1.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6440677966101694, "w1_mean": 0.4036804424237558}
+{"subset": "tomato_entire", "kind": "cut", "strength": 1.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.49107142857142855, "w1_mean": 0.17050029467035102}
+{"subset": "tomato_entire", "kind": "cut", "strength": 2.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5245535714285714, "w1_mean": 0.15873310524202264}
+{"subset": "tomato_entire", "kind": "cut", "strength": 2.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5602678571428571, "w1_mean": 0.21036310974012062}
+{"subset": "tomato_entire", "kind": "cut", "strength": 2.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.7627737226277372, "w1_mean": 0.7059592382409567}
+{"subset": "tomato_entire", "kind": "cut", "strength": 2.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.8065693430656934, "w1_mean": 0.6696881497101606}
+{"subset": "tomato_entire", "kind": "cut", "strength": 2.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5044642857142857, "w1_mean": 0.3383845190299466}
+{"subset": "tomato_entire", "kind": "cut", "strength": 4.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6517857142857143, "w1_mean": 0.2024144617939736}
+{"subset": "tomato_entire", "kind": "cut", "strength": 4.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.6919642857142857, "w1_mean": 0.35966312203681194}
+{"subset": "tomato_entire", "kind": "cut", "strength": 4.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.86, "w1_mean": 1.263723572224569}
+{"subset": "tomato_entire", "kind": "cut", "strength": 4.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.9657534246575342, "w1_mean": 1.1896777596296075}
+{"subset": "tomato_entire", "kind": "cut", "strength": 4.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5758928571428571, "w1_mean": 0.6638706902131245}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 2, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.9866071428571429, "w1_mean": 0.7513167074525617}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 2, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 1.0834426551434768}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 2, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.46875, "w1_mean": 0.163475285289355}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 2, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.49759615384615385, "w1_mean": 0.19424300067525185}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 2, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.484375, "w1_mean": 0.18036127900882465}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 3, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 1.551824424081953}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 3, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 1.9179688559965387}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 3, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.53125, "w1_mean": 0.19848296615936073}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 3, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6418269230769231, "w1_mean": 0.2755165595849389}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 3, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.43973214285714285, "w1_mean": 0.1493790410230649}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 4, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 2.477664436864084}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 4, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 2.593476918105346}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 4, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.59375, "w1_mean": 0.2407671968771781}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 4, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.8052884615384616, "w1_mean": 0.3391257494377543}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 4, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.45535714285714285, "w1_mean": 0.1212373507972551}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 5, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 3.253278509883602}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 5, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 1.0, "w1_mean": 3.093644294491312}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 5, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.7235576923076923, "w1_mean": 0.2819365094677182}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 5, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.8918269230769231, "w1_mean": 0.41277086810655783}
+{"subset": "tomato_entire", "kind": "thicken", "strength": 5, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.53125, "w1_mean": 0.09574527499901102}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5401785714285714, "w1_mean": 0.1191406506499003}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.46205357142857145, "w1_mean": 0.09973400256291538}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5072115384615384, "w1_mean": 0.14498010885788018}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5240384615384616, "w1_mean": 0.183891282313364}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.47767857142857145, "w1_mean": 0.06356654682937675}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5513392857142857, "w1_mean": 0.20337184512177478}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5357142857142857, "w1_mean": 0.15036040054080121}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5408653846153846, "w1_mean": 0.1960420969973417}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.5796019900497512, "w1_mean": 0.25464826363694243}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.5334821428571429, "w1_mean": 0.09558299956241326}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6830357142857143, "w1_mean": 0.4062743169433174}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.640625, "w1_mean": 0.3022580997801081}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6057692307692307, "w1_mean": 0.22249159097982427}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.625, "w1_mean": 0.332286225675236}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.47767857142857145, "w1_mean": 0.12976280942114982}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.796875, "w1_mean": 0.605591352647273}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.7209821428571429, "w1_mean": 0.42955699316919915}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.6923076923076923, "w1_mean": 0.28873111933502527}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany_minor", "binary": false, "n": 224, "n_photos": 94, "one_nna": 0.7295597484276729, "w1_mean": 0.4142999420982754}
+{"subset": "tomato_entire", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": true, "n": 224, "n_photos": 94, "one_nna": 0.46651785714285715, "w1_mean": 0.150495540925679}
+{"subset": "tomato_asymmetry", "kind": "none", "strength": 0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5112903225806451, "w1_mean": 0.09625820495461473}
+{"subset": "tomato_asymmetry", "kind": "none", "strength": 0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5016129032258064, "w1_mean": 0.08664978202716081}
+{"subset": "tomato_asymmetry", "kind": "none", "strength": 0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5105633802816901, "w1_mean": 0.09981430193742458}
+{"subset": "tomato_asymmetry", "kind": "none", "strength": 0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5017605633802817, "w1_mean": 0.09716726358541214}
+{"subset": "tomato_asymmetry", "kind": "none", "strength": 0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.4870967741935484, "w1_mean": 0.09692237448265299}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5370967741935484, "w1_mean": 0.1711464239253609}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.1, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5306451612903226, "w1_mean": 0.1684889545943893}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.4876760563380282, "w1_mean": 0.1371748452541093}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.1, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.551056338028169, "w1_mean": 0.17937398981169217}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.1, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5338709677419354, "w1_mean": 0.35015439441354546}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6209677419354839, "w1_mean": 0.3559705365051821}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.25, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.632258064516129, "w1_mean": 0.43518219913096184}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6038732394366197, "w1_mean": 0.21442934365938865}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.25, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7854609929078015, "w1_mean": 0.3456529822655541}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.25, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.6048387096774194, "w1_mean": 0.8952762933161195}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.8419354838709677, "w1_mean": 0.7500949908313423}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.5, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.8096774193548387, "w1_mean": 0.9813687633423487}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7887323943661971, "w1_mean": 0.33886889219470134}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9541984732824428, "w1_mean": 0.6211545742806944}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.5, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.7935483870967742, "w1_mean": 1.7733445533711623}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9806451612903225, "w1_mean": 1.3227394542390152}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.75, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.9790322580645161, "w1_mean": 1.7264018765573297}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9612676056338029, "w1_mean": 0.4587120104129765}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.75, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 0.903711435843674}
+{"subset": "tomato_asymmetry", "kind": "remove_minor", "strength": 0.75, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.9887096774193549, "w1_mean": 2.6189795587378843}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 0.5, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5080645161290323, "w1_mean": 0.10630904299687832}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 0.5, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5161290322580645, "w1_mean": 0.1065252736955343}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 0.5, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6150793650793651, "w1_mean": 0.2843354667190593}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 0.5, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6111111111111112, "w1_mean": 0.24701008912469907}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 0.5, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5290322580645161, "w1_mean": 0.09394341203328634}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 1.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5096774193548387, "w1_mean": 0.11918191960155336}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 1.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5112903225806451, "w1_mean": 0.1377812699354342}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 1.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6363636363636364, "w1_mean": 0.435841895001135}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 1.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6409090909090909, "w1_mean": 0.39326677095438545}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 1.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.49193548387096775, "w1_mean": 0.15512924950758558}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 2.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5725806451612904, "w1_mean": 0.16355116646573448}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 2.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.6161290322580645, "w1_mean": 0.22689250511164494}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 2.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.8121212121212121, "w1_mean": 0.7943505476449039}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 2.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.8445121951219512, "w1_mean": 0.7147422122618993}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 2.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.4532258064516129, "w1_mean": 0.2987409483507426}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 4.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7064516129032258, "w1_mean": 0.233087105421635}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 4.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.7516129032258064, "w1_mean": 0.36564697908949684}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 4.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9216867469879518, "w1_mean": 1.282428028706797}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 4.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9397590361445783, "w1_mean": 1.1960584066124198}
+{"subset": "tomato_asymmetry", "kind": "cut", "strength": 4.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5629032258064516, "w1_mean": 0.6073622902099387}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 2, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9967741935483871, "w1_mean": 0.7494448582945297}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 2, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.9983870967741936, "w1_mean": 1.1533000246495624}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 2, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5649122807017544, "w1_mean": 0.1592194471901757}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 2, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5701754385964912, "w1_mean": 0.17949572519911008}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 2, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5290322580645161, "w1_mean": 0.16138793375165622}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 3, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 1.5933393984262203}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 3, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 2.0086439167584214}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 3, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.589605734767025, "w1_mean": 0.217716233334294}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 3, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6971326164874552, "w1_mean": 0.26598928132210986}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 3, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5370967741935484, "w1_mean": 0.1804730903194721}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 4, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 2.5632975495265917}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 4, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 2.6351209685110413}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 4, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6433691756272402, "w1_mean": 0.2557031147986109}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 4, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.8046594982078853, "w1_mean": 0.3415884651993483}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 4, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5, "w1_mean": 0.1737720083722164}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 5, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 3.357918836776831}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 5, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 1.0, "w1_mean": 3.121044638735006}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 5, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7325174825174825, "w1_mean": 0.2830725146841526}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 5, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.9055944055944056, "w1_mean": 0.3966855908293129}
+{"subset": "tomato_asymmetry", "kind": "thicken", "strength": 5, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5306451612903226, "w1_mean": 0.12653609435130825}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.4790322580645161, "w1_mean": 0.10007729950295864}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 5.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5241935483870968, "w1_mean": 0.08167209454301297}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5259515570934256, "w1_mean": 0.14016979088270218}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5506993006993007, "w1_mean": 0.1703193980815133}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 5.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5241935483870968, "w1_mean": 0.08368849818989998}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.5725806451612904, "w1_mean": 0.16889027933500372}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 10.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5241935483870968, "w1_mean": 0.1188940434574163}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6065292096219931, "w1_mean": 0.19905989930199167}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6407942238267148, "w1_mean": 0.2425257378774641}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 10.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.482258064516129, "w1_mean": 0.08893243549287724}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7, "w1_mean": 0.39302640199951033}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 20.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.6435483870967742, "w1_mean": 0.2591367646806462}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6445993031358885, "w1_mean": 0.2123755750088381}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.6929460580912863, "w1_mean": 0.3045249010289454}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 20.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.5032258064516129, "w1_mean": 0.10127900362590876}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.8193548387096774, "w1_mean": 0.6033068847591445}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 30.0, "space": "stats", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.714516129032258, "w1_mean": 0.39095433952782704}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7508896797153025, "w1_mean": 0.2851951885327733}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany_minor", "binary": false, "n": 310, "n_photos": 102, "one_nna": 0.7725225225225225, "w1_mean": 0.37526116094551576}
+{"subset": "tomato_asymmetry", "kind": "rotate_secondaries", "strength": 30.0, "space": "botany", "binary": true, "n": 310, "n_photos": 102, "one_nna": 0.49838709677419357, "w1_mean": 0.11495394228095386}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.517, "one_nna_raw": 0.497, "fd": 27.45604951584744, "kid": 0.03065631241135236}
+{"subset": "chamber", "kind": "none", "strength": 0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.528, "one_nna_raw": 0.527, "fd": 34.53511842272542, "kid": 0.02888974088167373}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.537, "one_nna_raw": 0.535, "fd": 29.204439963669984, "kid": 0.07267630902356359}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.1, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.575, "one_nna_raw": 0.566, "fd": 37.65724235404889, "kid": 0.09224491724656048}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.682, "one_nna_raw": 0.655, "fd": 53.239692213871194, "kid": 0.46642782665019666}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.25, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.687, "one_nna_raw": 0.669, "fd": 78.0532197115707, "kid": 0.7017871766486863}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.905, "one_nna_raw": 0.901, "fd": 145.49316866221687, "kid": 1.8882255609467506}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.901, "one_nna_raw": 0.895, "fd": 216.46481567029332, "kid": 2.692602301705712}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.99, "one_nna_raw": 0.989, "fd": 319.1118732607062, "kid": 4.588283473041507}
+{"subset": "chamber", "kind": "remove_minor", "strength": 0.75, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.99, "one_nna_raw": 0.99, "fd": 437.34082324864124, "kid": 5.815866528266021}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.551, "one_nna_raw": 0.538, "fd": 41.35751582936496, "kid": 0.22220501305012874}
+{"subset": "chamber", "kind": "cut", "strength": 0.5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.573, "one_nna_raw": 0.58, "fd": 44.55076807701175, "kid": 0.16470882549430854}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.684, "one_nna_raw": 0.668, "fd": 64.4182657879569, "kid": 0.564878091128513}
+{"subset": "chamber", "kind": "cut", "strength": 1.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.618, "one_nna_raw": 0.621, "fd": 62.09429827962401, "kid": 0.4181077851504824}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.841, "one_nna_raw": 0.83, "fd": 128.2409988332331, "kid": 1.5762347655732185}
+{"subset": "chamber", "kind": "cut", "strength": 2.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.767, "one_nna_raw": 0.758, "fd": 115.447750006114, "kid": 1.222741237416706}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.958, "one_nna_raw": 0.95, "fd": 276.61091451704647, "kid": 3.748969903069714}
+{"subset": "chamber", "kind": "cut", "strength": 4.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.926, "one_nna_raw": 0.919, "fd": 261.2213326825548, "kid": 3.4112807213719734}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.946, "one_nna_raw": 0.94, "fd": 138.26208761825364, "kid": 2.0700884487730136}
+{"subset": "chamber", "kind": "thicken", "strength": 2, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.926, "one_nna_raw": 0.912, "fd": 135.5254700890473, "kid": 1.712516067971201}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 418.67014981043275, "kid": 6.959487154488002}
+{"subset": "chamber", "kind": "thicken", "strength": 3, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.997, "one_nna_raw": 0.996, "fd": 392.5241618241763, "kid": 5.803715684264027}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 749.8425905004242, "kid": 12.068646756521886}
+{"subset": "chamber", "kind": "thicken", "strength": 4, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.999, "one_nna_raw": 1.0, "fd": 726.8507738393184, "kid": 10.63504330890396}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 1070.1277663848398, "kid": 16.419363063543386}
+{"subset": "chamber", "kind": "thicken", "strength": 5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 1084.1639201386693, "kid": 15.132004707873548}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.589, "one_nna_raw": 0.58, "fd": 34.59799056636098, "kid": 0.14208976358745673}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 5.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.566, "one_nna_raw": 0.577, "fd": 43.26943555383741, "kid": 0.1498485363081059}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.695, "one_nna_raw": 0.696, "fd": 57.65495143322289, "kid": 0.4448616108555896}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 10.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.647, "one_nna_raw": 0.646, "fd": 74.43807112857473, "kid": 0.5636952803348336}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.85, "one_nna_raw": 0.842, "fd": 131.91433282964897, "kid": 1.4560044323087382}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 20.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.827, "one_nna_raw": 0.811, "fd": 155.37597105962107, "kid": 1.7251504762489134}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 614, "one_nna": 0.894, "one_nna_raw": 0.895, "fd": 181.38635949855575, "kid": 2.1749825292956615}
+{"subset": "chamber", "kind": "rotate_secondaries", "strength": 30.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 614, "one_nna": 0.88, "one_nna_raw": 0.882, "fd": 212.24564863158048, "kid": 2.56694279626182}
+{"subset": "field", "kind": "none", "strength": 0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.49, "one_nna_raw": 0.478, "fd": 17.09582453291739, "kid": 0.00103277253738554}
+{"subset": "field", "kind": "none", "strength": 0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.483, "one_nna_raw": 0.468, "fd": 23.95506714241526, "kid": 0.01151361279961094}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.535, "one_nna_raw": 0.531, "fd": 24.77505391811701, "kid": 0.15341025104271466}
+{"subset": "field", "kind": "remove_minor", "strength": 0.1, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.56, "one_nna_raw": 0.563, "fd": 39.80666205121145, "kid": 0.29335821132881534}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.717, "one_nna_raw": 0.71, "fd": 49.33782887060863, "kid": 0.6098493008427468}
+{"subset": "field", "kind": "remove_minor", "strength": 0.25, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.732, "one_nna_raw": 0.74, "fd": 87.09149520122264, "kid": 1.0827312788129362}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.95, "one_nna_raw": 0.955, "fd": 128.71707119375816, "kid": 2.103812195242533}
+{"subset": "field", "kind": "remove_minor", "strength": 0.5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.952, "one_nna_raw": 0.945, "fd": 210.5303609359271, "kid": 3.1580098103712615}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.992, "one_nna_raw": 0.992, "fd": 291.80038675300284, "kid": 5.090162479423832}
+{"subset": "field", "kind": "remove_minor", "strength": 0.75, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.994, "one_nna_raw": 0.993, "fd": 417.57715857896835, "kid": 6.609129438198785}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.563, "one_nna_raw": 0.552, "fd": 27.640955111921073, "kid": 0.16407007647400462}
+{"subset": "field", "kind": "cut", "strength": 0.5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.529, "one_nna_raw": 0.526, "fd": 30.091529969935777, "kid": 0.09519052500014169}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.719, "one_nna_raw": 0.691, "fd": 46.03465178544252, "kid": 0.48863481412016085}
+{"subset": "field", "kind": "cut", "strength": 1.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.609, "one_nna_raw": 0.597, "fd": 43.09903832094119, "kid": 0.31502165700446483}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.864, "one_nna_raw": 0.851, "fd": 97.45827427483493, "kid": 1.3933704036201036}
+{"subset": "field", "kind": "cut", "strength": 2.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.747, "one_nna_raw": 0.735, "fd": 86.70878255694527, "kid": 1.0300701271590214}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.981, "one_nna_raw": 0.979, "fd": 222.91514347541846, "kid": 3.525088415840578}
+{"subset": "field", "kind": "cut", "strength": 4.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.931, "one_nna_raw": 0.925, "fd": 215.0054546193553, "kid": 3.1322576684126275}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.976, "one_nna_raw": 0.974, "fd": 152.1078276462112, "kid": 2.7528733393917193}
+{"subset": "field", "kind": "thicken", "strength": 2, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.952, "one_nna_raw": 0.935, "fd": 149.6028526055925, "kid": 2.392107114659524}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.999, "one_nna_raw": 0.999, "fd": 428.7192718777787, "kid": 8.12113581555171}
+{"subset": "field", "kind": "thicken", "strength": 3, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.995, "one_nna_raw": 0.993, "fd": 432.48889756582935, "kid": 7.412378619293314}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 746.0060809390953, "kid": 13.44632018332608}
+{"subset": "field", "kind": "thicken", "strength": 4, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.999, "one_nna_raw": 0.999, "fd": 785.788325059599, "kid": 12.97180584412574}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 1064.783463743908, "kid": 17.912199853931394}
+{"subset": "field", "kind": "thicken", "strength": 5, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 1.0, "one_nna_raw": 1.0, "fd": 1145.6231117631537, "kid": 18.01448505191345}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.57, "one_nna_raw": 0.571, "fd": 24.157918707556973, "kid": 0.13695368554217424}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 5.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.551, "one_nna_raw": 0.548, "fd": 34.08550169475075, "kid": 0.19100077887889455}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.746, "one_nna_raw": 0.727, "fd": 40.06192165106927, "kid": 0.3990093076638388}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 10.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.681, "one_nna_raw": 0.67, "fd": 52.66859088450599, "kid": 0.48535104627339365}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.911, "one_nna_raw": 0.899, "fd": 98.37925189795521, "kid": 1.347224443189532}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 20.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.825, "one_nna_raw": 0.813, "fd": 119.37745766315459, "kid": 1.55805083464287}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "dinov2", "binary": false, "n": 500, "n_photos": 188, "one_nna": 0.949, "one_nna_raw": 0.938, "fd": 144.48228455912192, "kid": 2.053800492494105}
+{"subset": "field", "kind": "rotate_secondaries", "strength": 30.0, "space": "dinov2", "binary": true, "n": 500, "n_photos": 188, "one_nna": 0.896, "one_nna_raw": 0.9, "fd": 175.15355528198904, "kid": 2.3916888647926413}

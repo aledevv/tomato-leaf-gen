@@ -1,0 +1,452 @@
+[
+ {
+  "space_a": "stats",
+  "space_b": "botany",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7593953924453133,
+   "colonization": 0.989942999537549,
+   "VeinFlow": 0.559079305272469,
+   "VeinFlow+repair": 0.5408084992546144
+  },
+  "spearman": 1.0,
+  "per_collection": {
+   "chamber": 0.7999999999999999,
+   "field": 1.0,
+   "BILs": 1.0,
+   "tomato_entire": 1.0,
+   "tomato_asymmetry": 1.0
+  }
+ },
+ {
+  "space_a": "stats",
+  "space_b": "botany",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665,
+   "real_coarse": 0.9348888888888889,
+   "real_coarse_fill": 0.8776444444444446,
+   "oracle": 0.591288888888889
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7593953924453133,
+   "colonization": 0.989942999537549,
+   "VeinFlow": 0.559079305272469,
+   "VeinFlow+repair": 0.5408084992546144,
+   "real_coarse": 0.6736023897869743,
+   "real_coarse_fill": 0.4499956000619025,
+   "oracle": 0.5656292801291187
+  },
+  "spearman": 0.5357142857142858,
+  "per_collection": {
+   "chamber": 0.42857142857142866,
+   "field": 0.7857142857142859,
+   "BILs": 0.7142857142857144,
+   "tomato_entire": 0.8571428571428573,
+   "tomato_asymmetry": 0.6071428571428572
+  }
+ },
+ {
+  "space_a": "stats",
+  "space_b": "botany_minor",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7763126468617243,
+   "colonization": 0.9990821274828251,
+   "VeinFlow": 0.9925442179637812,
+   "VeinFlow+repair": 0.5974236694161743
+  },
+  "spearman": 0.7999999999999999,
+  "per_collection": {
+   "chamber": 0.7999999999999999,
+   "field": 0.7999999999999999,
+   "BILs": 0.7999999999999999,
+   "tomato_entire": 0.7999999999999999,
+   "tomato_asymmetry": 0.7999999999999999
+  }
+ },
+ {
+  "space_a": "stats",
+  "space_b": "botany_minor",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665,
+   "real_coarse": 0.9348888888888889,
+   "real_coarse_fill": 0.8776444444444446,
+   "oracle": 0.591288888888889
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7763126468617243,
+   "colonization": 0.9990821274828251,
+   "VeinFlow": 0.9925442179637812,
+   "VeinFlow+repair": 0.5974236694161743,
+   "real_coarse": 0.7760001156407751,
+   "real_coarse_fill": 0.682051650579796,
+   "oracle": 1.0
+  },
+  "spearman": 0.14285714285714288,
+  "per_collection": {
+   "chamber": 0.10811249552346709,
+   "field": 0.21428571428571433,
+   "BILs": 0.0,
+   "tomato_entire": -0.07142857142857144,
+   "tomato_asymmetry": 0.03571428571428572
+  }
+ },
+ {
+  "space_a": "stats",
+  "space_b": "dinov2",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665
+  },
+  "mean_one_nna_b": {
+   "tps": 0.754,
+   "colonization": 1.0,
+   "VeinFlow": 0.9739777777777778,
+   "VeinFlow+repair": 0.9715555555555555
+  },
+  "spearman": 0.39999999999999997,
+  "per_collection": {
+   "chamber": 0.39999999999999997,
+   "field": 0.19999999999999998,
+   "BILs": 0.39999999999999997,
+   "tomato_entire": 0.39999999999999997,
+   "tomato_asymmetry": 0.39999999999999997
+  }
+ },
+ {
+  "space_a": "stats",
+  "space_b": "dinov2",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8737555555555556,
+   "colonization": 0.9983777777777778,
+   "VeinFlow": 0.6566222222222222,
+   "VeinFlow+repair": 0.5878666666666665,
+   "real_coarse": 0.9348888888888889,
+   "real_coarse_fill": 0.8776444444444446,
+   "oracle": 0.591288888888889
+  },
+  "mean_one_nna_b": {
+   "tps": 0.754,
+   "colonization": 1.0,
+   "VeinFlow": 0.9739777777777778,
+   "VeinFlow+repair": 0.9715555555555555,
+   "real_coarse": 0.7657111111111111,
+   "real_coarse_fill": 0.9283333333333333,
+   "oracle": 0.9910666666666668
+  },
+  "spearman": -0.03571428571428572,
+  "per_collection": {
+   "chamber": -0.10714285714285716,
+   "field": -0.03571428571428572,
+   "BILs": -0.10714285714285716,
+   "tomato_entire": -0.1785714285714286,
+   "tomato_asymmetry": -0.10714285714285716
+  }
+ },
+ {
+  "space_a": "stats_binary",
+  "space_b": "dinov2_binary",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "ayub",
+   "benfenati"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8755111111111111,
+   "colonization": 0.9987777777777778,
+   "VeinFlow": 0.6043555555555555,
+   "VeinFlow+repair": 0.6028444444444445,
+   "ayub": 1.0,
+   "benfenati": 1.0
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7624222222222222,
+   "colonization": 1.0,
+   "VeinFlow": 0.7430888888888889,
+   "VeinFlow+repair": 0.7033111111111111,
+   "ayub": 1.0,
+   "benfenati": 1.0
+  },
+  "spearman": 0.954863710632231,
+  "per_collection": {
+   "chamber": 0.8932596002688613,
+   "field": 0.954863710632231,
+   "BILs": 0.8441622892989753,
+   "tomato_entire": 0.954863710632231,
+   "tomato_asymmetry": 0.9354838709677421
+  }
+ },
+ {
+  "space_a": "stats_binary",
+  "space_b": "dinov2_binary",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "ayub",
+   "benfenati",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8755111111111111,
+   "colonization": 0.9987777777777778,
+   "VeinFlow": 0.6043555555555555,
+   "VeinFlow+repair": 0.6028444444444445,
+   "ayub": 1.0,
+   "benfenati": 1.0,
+   "real_coarse": 0.8864888888888889,
+   "real_coarse_fill": 0.9723333333333333,
+   "oracle": 0.6452888888888888
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7624222222222222,
+   "colonization": 1.0,
+   "VeinFlow": 0.7430888888888889,
+   "VeinFlow+repair": 0.7033111111111111,
+   "ayub": 1.0,
+   "benfenati": 1.0,
+   "real_coarse": 0.8244444444444443,
+   "real_coarse_fill": 0.9525555555555554,
+   "oracle": 0.7956666666666667
+  },
+  "spearman": 0.9702918332486787,
+  "per_collection": {
+   "chamber": 0.9532691695074738,
+   "field": 0.9702918332486787,
+   "BILs": 0.8547320749391975,
+   "tomato_entire": 0.9702918332486787,
+   "tomato_asymmetry": 0.9310344827586208
+  }
+ },
+ {
+  "space_a": "stats_binary",
+  "space_b": "botany_binary",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "ayub",
+   "benfenati"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8755111111111111,
+   "colonization": 0.9987777777777778,
+   "VeinFlow": 0.6043555555555555,
+   "VeinFlow+repair": 0.6028444444444445,
+   "ayub": 1.0,
+   "benfenati": 1.0
+  },
+  "mean_one_nna_b": {
+   "tps": 0.5072666666666666,
+   "colonization": 0.9309111111111111,
+   "VeinFlow": 0.532688888888889,
+   "VeinFlow+repair": 0.5163777777777778,
+   "ayub": 1.0,
+   "benfenati": 0.9974000000000001
+  },
+  "spearman": 0.8116794499134278,
+  "per_collection": {
+   "chamber": 0.8116794499134278,
+   "field": 0.8116794499134278,
+   "BILs": 0.8060599359358184,
+   "tomato_entire": 0.9411764705882354,
+   "tomato_asymmetry": 0.8932596002688613
+  }
+ },
+ {
+  "space_a": "stats_binary",
+  "space_b": "botany_binary",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "ayub",
+   "benfenati",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.8755111111111111,
+   "colonization": 0.9987777777777778,
+   "VeinFlow": 0.6043555555555555,
+   "VeinFlow+repair": 0.6028444444444445,
+   "ayub": 1.0,
+   "benfenati": 1.0,
+   "real_coarse": 0.8864888888888889,
+   "real_coarse_fill": 0.9723333333333333,
+   "oracle": 0.6452888888888888
+  },
+  "mean_one_nna_b": {
+   "tps": 0.5072666666666666,
+   "colonization": 0.9309111111111111,
+   "VeinFlow": 0.532688888888889,
+   "VeinFlow+repair": 0.5163777777777778,
+   "ayub": 1.0,
+   "benfenati": 0.9974000000000001,
+   "real_coarse": 0.9407555555555556,
+   "real_coarse_fill": 0.8814444444444444,
+   "oracle": 0.7195777777777776
+  },
+  "spearman": 0.8451956828432803,
+  "per_collection": {
+   "chamber": 0.8451956828432803,
+   "field": 0.7364081197050363,
+   "BILs": 0.7932560065119302,
+   "tomato_entire": 0.8823529411764707,
+   "tomato_asymmetry": 0.8511331870602444
+  }
+ },
+ {
+  "space_a": "botany",
+  "space_b": "dinov2_binary",
+  "rows": "generators",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.7593953924453133,
+   "colonization": 0.989942999537549,
+   "VeinFlow": 0.559079305272469,
+   "VeinFlow+repair": 0.5408084992546144
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7624222222222222,
+   "colonization": 1.0,
+   "VeinFlow": 0.7430888888888889,
+   "VeinFlow+repair": 0.7033111111111111
+  },
+  "spearman": 1.0,
+  "per_collection": {
+   "chamber": 0.7999999999999999,
+   "field": 1.0,
+   "BILs": 0.7999999999999999,
+   "tomato_entire": 1.0,
+   "tomato_asymmetry": 1.0
+  }
+ },
+ {
+  "space_a": "botany",
+  "space_b": "dinov2_binary",
+  "rows": "all",
+  "labels": [
+   "tps",
+   "colonization",
+   "VeinFlow",
+   "VeinFlow+repair",
+   "real_coarse",
+   "real_coarse_fill",
+   "oracle"
+  ],
+  "mean_one_nna_a": {
+   "tps": 0.7593953924453133,
+   "colonization": 0.989942999537549,
+   "VeinFlow": 0.559079305272469,
+   "VeinFlow+repair": 0.5408084992546144,
+   "real_coarse": 0.6736023897869743,
+   "real_coarse_fill": 0.4499956000619025,
+   "oracle": 0.5656292801291187
+  },
+  "mean_one_nna_b": {
+   "tps": 0.7624222222222222,
+   "colonization": 1.0,
+   "VeinFlow": 0.7430888888888889,
+   "VeinFlow+repair": 0.7033111111111111,
+   "real_coarse": 0.8244444444444443,
+   "real_coarse_fill": 0.9525555555555554,
+   "oracle": 0.7956666666666667
+  },
+  "spearman": 0.3571428571428572,
+  "per_collection": {
+   "chamber": 0.3214285714285715,
+   "field": 0.6071428571428572,
+   "BILs": 0.03571428571428572,
+   "tomato_entire": 0.8571428571428573,
+   "tomato_asymmetry": 0.25
+  }
+ }
+]
